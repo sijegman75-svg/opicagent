@@ -1,0 +1,373 @@
+{
+  "timestamp": "2026-04-08T02:17:09.285Z",
+  "reason": "compaction",
+  "status": {
+    "version": "3.0",
+    "lastUpdated": "2026-04-08T02:12:58.794Z",
+    "activeFeatures": [
+      "opicagent",
+      "supabase.ts",
+      "speech.ts",
+      "stores",
+      "auth",
+      "(auth)",
+      "(student)",
+      "lessons",
+      "practice",
+      "(admin)",
+      "students",
+      "content",
+      "sentences"
+    ],
+    "primaryFeature": "opicagent",
+    "features": {
+      "opicagent": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:10:04.787Z",
+          "lastUpdated": "2026-04-08T02:10:58.347Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/index.tsx"
+      },
+      "supabase.ts": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:10:06.848Z",
+          "lastUpdated": "2026-04-08T02:10:06.848Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/src/services/supabase.ts"
+      },
+      "speech.ts": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:10:10.708Z",
+          "lastUpdated": "2026-04-08T02:10:10.708Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/src/services/speech.ts"
+      },
+      "stores": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:10:19.189Z",
+          "lastUpdated": "2026-04-08T02:10:29.016Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/src/stores/lesson-store.ts"
+      },
+      "auth": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:10:40.499Z",
+          "lastUpdated": "2026-04-08T02:10:48.277Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/src/features/auth/components/LoginScreen.tsx"
+      },
+      "(auth)": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:11:00.160Z",
+          "lastUpdated": "2026-04-08T02:11:00.160Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/_layout.tsx"
+      },
+      "(student)": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:11:02.957Z",
+          "lastUpdated": "2026-04-08T02:11:59.598Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(student)/dashboard.tsx"
+      },
+      "lessons": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:11:19.017Z",
+          "lastUpdated": "2026-04-08T02:12:49.906Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(admin)/content/lessons/new.tsx"
+      },
+      "practice": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:11:48.222Z",
+          "lastUpdated": "2026-04-08T02:11:48.222Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(student)/practice/[sentenceId].tsx"
+      },
+      "(admin)": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:12:06.596Z",
+          "lastUpdated": "2026-04-08T02:12:20.960Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(admin)/index.tsx"
+      },
+      "students": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:12:30.790Z",
+          "lastUpdated": "2026-04-08T02:12:30.790Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(admin)/students/[id].tsx"
+      },
+      "content": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:12:40.052Z",
+          "lastUpdated": "2026-04-08T02:12:40.052Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(admin)/content/index.tsx"
+      },
+      "sentences": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-04-08T02:12:58.789Z",
+          "lastUpdated": "2026-04-08T02:12:58.789Z"
+        },
+        "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(admin)/content/sentences/new.tsx"
+      }
+    },
+    "pipeline": {
+      "currentPhase": 1,
+      "level": "Dynamic",
+      "phaseHistory": []
+    },
+    "session": {
+      "startedAt": "2026-04-08T00:50:00.434Z",
+      "onboardingCompleted": false,
+      "lastActivity": "2026-04-08T02:12:58.794Z"
+    },
+    "history": [
+      {
+        "timestamp": "2026-04-08T02:10:04.794Z",
+        "feature": "opicagent",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:06.855Z",
+        "feature": "supabase.ts",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:10.716Z",
+        "feature": "speech.ts",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:16.861Z",
+        "feature": "opicagent",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:19.194Z",
+        "feature": "stores",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:26.523Z",
+        "feature": "stores",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:29.027Z",
+        "feature": "stores",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:40.507Z",
+        "feature": "auth",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:41.576Z",
+        "feature": "auth",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:48.282Z",
+        "feature": "auth",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:53.892Z",
+        "feature": "opicagent",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:55.312Z",
+        "feature": "opicagent",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:10:58.352Z",
+        "feature": "opicagent",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:11:00.168Z",
+        "feature": "(auth)",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:11:02.964Z",
+        "feature": "(student)",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:11:11.561Z",
+        "feature": "(student)",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:11:19.022Z",
+        "feature": "lessons",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:11:48.227Z",
+        "feature": "practice",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:11:59.602Z",
+        "feature": "(student)",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:12:06.600Z",
+        "feature": "(admin)",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:12:20.964Z",
+        "feature": "(admin)",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:12:30.796Z",
+        "feature": "students",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:12:40.056Z",
+        "feature": "content",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:12:49.916Z",
+        "feature": "lessons",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-04-08T02:12:58.793Z",
+        "feature": "sentences",
+        "phase": "do",
+        "action": "updated"
+      }
+    ],
+    "stateMachine": {
+      "defaultWorkflow": "default",
+      "activeWorkflows": {},
+      "totalTransitions": 0
+    },
+    "automation": {
+      "globalLevel": 2,
+      "trustScore": 40,
+      "pendingApprovals": 0,
+      "lastGateResult": null
+    },
+    "team": {
+      "enabled": true,
+      "stateFile": ".bkit/runtime/agent-state.json",
+      "eventsFile": ".bkit/runtime/agent-events.jsonl"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "sessionId": "b675f429-2808-44aa-8ae8-40a002f8a29a",
+    "reason": "other",
+    "endedAt": "2026-04-10T01:30:02.199Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "cfa7440d-780c-4f7e-b80d-b27ffe481afc",
+    "reason": "other",
+    "endedAt": "2026-04-13T01:08:55.277Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  }
+]

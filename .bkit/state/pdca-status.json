@@ -1,0 +1,708 @@
+{
+  "version": "3.0",
+  "lastUpdated": "2026-04-15T07:14:08.026Z",
+  "activeFeatures": [
+    "opicagent",
+    "supabase.ts",
+    "speech.ts",
+    "stores",
+    "auth",
+    "(auth)",
+    "(student)",
+    "lessons",
+    "practice",
+    "(admin)",
+    "students",
+    "content",
+    "sentences",
+    "Gap Analysis — english-speaking-practice",
+    "ui",
+    "dashboard"
+  ],
+  "primaryFeature": "opicagent",
+  "features": {
+    "opicagent": {
+      "phase": "archived",
+      "phaseNumber": 7,
+      "matchRate": 94.6,
+      "iterationCount": 2,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:10:04.787Z",
+        "lastUpdated": "2026-04-15T00:00:00.000Z",
+        "archivedAt": "2026-04-15T00:00:00.000Z"
+      },
+      "archivedTo": "docs/archive/2026-04/english-speaking-practice/",
+      "lastFile": "C:/Users/sijeg/opicagent/app/index.tsx"
+    },
+    "supabase.ts": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:10:06.848Z",
+        "lastUpdated": "2026-04-08T02:10:06.848Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/src/services/supabase.ts"
+    },
+    "speech.ts": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:10:10.708Z",
+        "lastUpdated": "2026-04-15T07:05:41.722Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/src/services/speech.ts"
+    },
+    "stores": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:10:19.189Z",
+        "lastUpdated": "2026-04-08T02:10:29.016Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/src/stores/lesson-store.ts"
+    },
+    "auth": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:10:40.499Z",
+        "lastUpdated": "2026-04-08T02:10:48.277Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/src/features/auth/components/LoginScreen.tsx"
+    },
+    "(auth)": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:11:00.160Z",
+        "lastUpdated": "2026-04-08T02:11:00.160Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/_layout.tsx"
+    },
+    "(student)": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:11:02.957Z",
+        "lastUpdated": "2026-04-15T07:07:53.237Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(student)/dashboard.tsx"
+    },
+    "lessons": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:11:19.017Z",
+        "lastUpdated": "2026-04-15T07:14:07.356Z"
+      },
+      "lastFile": "C:\\Users\\sijeg\\opicagent\\app\\(auth)\\(admin)\\content\\lessons\\new.tsx"
+    },
+    "practice": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:11:48.222Z",
+        "lastUpdated": "2026-04-15T07:12:59.695Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/src/features/practice/components/PracticeScreen.tsx"
+    },
+    "(admin)": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:12:06.596Z",
+        "lastUpdated": "2026-04-15T07:13:04.675Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(admin)/index.tsx"
+    },
+    "students": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:12:30.790Z",
+        "lastUpdated": "2026-04-15T07:13:09.207Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/app/(auth)/(admin)/students/[id].tsx"
+    },
+    "content": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:12:40.052Z",
+        "lastUpdated": "2026-04-15T07:13:53.588Z"
+      },
+      "lastFile": "C:\\Users\\sijeg\\opicagent\\app\\(auth)\\(admin)\\content\\index.tsx"
+    },
+    "sentences": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:12:58.789Z",
+        "lastUpdated": "2026-04-15T07:14:08.018Z"
+      },
+      "lastFile": "C:\\Users\\sijeg\\opicagent\\app\\(auth)\\(admin)\\content\\sentences\\new.tsx"
+    },
+    "Gap Analysis — english-speaking-practice": {
+      "phase": "act",
+      "phaseNumber": 5,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:21:22.202Z",
+        "lastUpdated": "2026-04-08T02:21:22.204Z"
+      },
+      "previousPhase": "check",
+      "autoAdvanced": true
+    },
+    "ui": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:24:32.635Z",
+        "lastUpdated": "2026-04-08T02:24:38.485Z"
+      },
+      "lastFile": "C:\\Users\\sijeg\\opicagent\\src\\components\\ui\\Card.tsx"
+    },
+    "dashboard": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-08T02:25:19.975Z",
+        "lastUpdated": "2026-04-15T07:12:13.798Z"
+      },
+      "lastFile": "C:/Users/sijeg/opicagent/src/features/dashboard/components/StudentDetail.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-04-08T00:50:00.434Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-04-15T07:14:08.026Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-04-08T02:10:04.794Z",
+      "feature": "opicagent",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:06.855Z",
+      "feature": "supabase.ts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:10.716Z",
+      "feature": "speech.ts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:16.861Z",
+      "feature": "opicagent",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:19.194Z",
+      "feature": "stores",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:26.523Z",
+      "feature": "stores",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:29.027Z",
+      "feature": "stores",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:40.507Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:41.576Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:48.282Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:53.892Z",
+      "feature": "opicagent",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:55.312Z",
+      "feature": "opicagent",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:10:58.352Z",
+      "feature": "opicagent",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:11:00.168Z",
+      "feature": "(auth)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:11:02.964Z",
+      "feature": "(student)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:11:11.561Z",
+      "feature": "(student)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:11:19.022Z",
+      "feature": "lessons",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:11:48.227Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:11:59.602Z",
+      "feature": "(student)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:12:06.600Z",
+      "feature": "(admin)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:12:20.964Z",
+      "feature": "(admin)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:12:30.796Z",
+      "feature": "students",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:12:40.056Z",
+      "feature": "content",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:12:49.916Z",
+      "feature": "lessons",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:12:58.793Z",
+      "feature": "sentences",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:21:22.211Z",
+      "feature": "Gap Analysis — english-speaking-practice",
+      "phase": "act",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:32.645Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:36.759Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:38.491Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:40.225Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:42.201Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:45.993Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:51.946Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:55.034Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:24:57.829Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:25:14.176Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:25:19.986Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:25:25.655Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:25:37.018Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:25:47.114Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:26:05.116Z",
+      "feature": "content",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:26:11.985Z",
+      "feature": "content",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:26:35.852Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:26:51.193Z",
+      "feature": "(student)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:27:04.737Z",
+      "feature": "(admin)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:27:29.396Z",
+      "feature": "(student)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:27:40.651Z",
+      "feature": "lessons",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:27:54.807Z",
+      "feature": "students",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-08T02:28:20.799Z",
+      "feature": "content",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:05:41.728Z",
+      "feature": "speech.ts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:06:11.899Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:06:33.870Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:06:44.715Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:06:54.712Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:07:22.601Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:07:53.242Z",
+      "feature": "(student)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:10:49.198Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:10:56.878Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:11:09.415Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:11:32.739Z",
+      "feature": "content",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:11:39.304Z",
+      "feature": "content",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:11:48.758Z",
+      "feature": "content",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:12:13.804Z",
+      "feature": "dashboard",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:12:23.444Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:12:38.144Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:12:45.672Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:12:50.259Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:12:55.003Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:12:59.702Z",
+      "feature": "practice",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:13:04.680Z",
+      "feature": "(admin)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:13:09.212Z",
+      "feature": "students",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:13:53.598Z",
+      "feature": "content",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:14:07.362Z",
+      "feature": "lessons",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-15T07:14:08.025Z",
+      "feature": "sentences",
+      "phase": "do",
+      "action": "updated"
+    }
+  ],
+  "stateMachine": {
+    "defaultWorkflow": "default",
+    "activeWorkflows": {},
+    "totalTransitions": 0
+  },
+  "automation": {
+    "globalLevel": 2,
+    "trustScore": 40,
+    "pendingApprovals": 0,
+    "lastGateResult": null
+  },
+  "team": {
+    "enabled": true,
+    "stateFile": ".bkit/runtime/agent-state.json",
+    "eventsFile": ".bkit/runtime/agent-events.jsonl"
+  }
+}
